@@ -1,0 +1,4 @@
+# Шаблон файлу db.properties: скопіюйте його як db.properties і вкажіть свій пароль
+db.url=jdbc:mysql://localhost:3306/lab11
+db.user=lab11
+db.password=ваш_пароль
